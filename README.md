@@ -1,2 +1,5 @@
 # Data_AdapBlinker
-The dataset consists of 2,704 annotated acoustic samples, collected from four demographic groups — African, Eastasian, Easteuropean, and Southasian — using a commodity speaker-microphone setup (HP ProBook 440 G5 laptop) to detect eye blinks via inaudible acoustic sensing. Each sample is labeled as either Blink or Non-blink and includes eight original features: FFT magnitude (the acoustic signal itself), Distance, Orientation, Light, Scenario, Participant ID, Speed, and Glasses status. 
+
+`Data.csv` is the fused acoustic eye-blink dataset. It consists of 2,704 annotated samples (1,352 blink and 1,352 non-blink) from four demographic groups: African, Eastasian, Easteuropean, and Southasian. It combines 676 real samples collected with the AdapBlinker system and 2,028 synthetic samples generated with SMAT-GAN.
+
+Each sample is labeled as either Blink or Nonblink and includes eight features: FFT, Distance, Orientation, Light, Scenario, Participant (demographic group), Speed, and Glasses.
